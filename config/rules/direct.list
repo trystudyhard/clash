@@ -1,0 +1,12 @@
+# 直连规则（behavior: classical，可直接被 rule-providers 引用）
+payload:
+  - DOMAIN-SUFFIX,cn
+  - DOMAIN-SUFFIX,baidu.com
+  - DOMAIN-SUFFIX,qq.com
+  - DOMAIN-SUFFIX,taobao.com
+  - DOMAIN-SUFFIX,jd.com
+  - DOMAIN-SUFFIX,bilibili.com
+  - DOMAIN-SUFFIX,zhihu.com
+  - DOMAIN-SUFFIX,aliyun.com
+  - DOMAIN-SUFFIX,163.com
+  - DOMAIN-SUFFIX,weixin.qq.com

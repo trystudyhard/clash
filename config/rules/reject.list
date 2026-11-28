@@ -1,0 +1,8 @@
+# 拦截规则（广告 / 跟踪，behavior: classical）
+payload:
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,googlesyndication.com
+  - DOMAIN-SUFFIX,googleadservices.com
+  - DOMAIN-SUFFIX,adservice.google.com
+  - DOMAIN-SUFFIX,umeng.com
+  - DOMAIN-SUFFIX,talkingdata.com

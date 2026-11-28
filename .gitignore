@@ -1,0 +1,4 @@
+# 安装包本地缓存，只进 Releases，不入库
+dist/
+*.exe
+*.sig
